@@ -1,0 +1,14 @@
+{
+  "id": "pw1",
+  "steps": {
+    "confirm-on-device": {},
+    "eject": {
+      "title": "Disconnect your Kindle",
+      "body": "Unplug the USB cable when Oxygen says it’s safe."
+    },
+    "prepare": {
+      "title": "Copying setup files",
+      "body": "Keep the USB cable connected."
+    }
+  }
+}

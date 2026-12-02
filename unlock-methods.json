@@ -38,32 +38,6 @@
       "automaticPriority": 100
     },
     {
-      "id": "k5",
-      "name": "K5 jailbreak",
-      "offline": true,
-      "resetsDevice": false,
-      "tooling": "none",
-      "detail": "This route does not yet have a complete native installation bundle.",
-      "matches": [
-        {
-          "models": [
-            "PW"
-          ],
-          "minimum": "5.2.0",
-          "maximum": "5.4.4.2"
-        },
-        {
-          "models": [
-            "PW2"
-          ],
-          "minimum": "5.4.0",
-          "maximum": "5.4.4.2"
-        }
-      ],
-      "automaticPriority": 90,
-      "enabled": false
-    },
-    {
       "id": "kindlebreak",
       "name": "KindleBreak",
       "preview": {"model": "PW2", "firmware": "5.10.3"},
