@@ -1,0 +1,38 @@
+{
+  "prompts": {
+    "copy-setup-files": {
+      "title": "Copying setup files",
+      "body": "Keep the USB cable connected."
+    },
+    "disconnect-kindle": {
+      "title": "Disconnect your Kindle",
+      "body": "Unplug the USB cable when Oxygen says it’s safe."
+    },
+    "install-unlock": {
+      "title": "Install the unlock"
+    },
+    "open-browser": {
+      "title": "Open Experimental Browser"
+    },
+    "open-setup-book": {
+      "title": "Open the setup book"
+    },
+    "open-spidercat": {
+      "title": "Open SpiderCat"
+    },
+    "prepare-unlock": {
+      "title": "Preparing the unlock",
+      "body": "Keep your Kindle connected while Oxygen prepares the unlock files."
+    },
+    "reconnect-kindle": {
+      "title": "Reconnect your Kindle",
+      "body": "Connect your Kindle to the computer with its USB cable."
+    },
+    "restart-kindle": {
+      "title": "Restart your Kindle"
+    },
+    "run-unlock": {
+      "title": "Run the unlock"
+    }
+  }
+}
